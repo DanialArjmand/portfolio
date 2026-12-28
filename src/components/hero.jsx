@@ -1,3 +1,6 @@
+import { GoDownload } from "react-icons/go";
+import { BsArrowRight } from "react-icons/bs";
+
 function Hero() {
   return (
     <div className="w-full flex justify-center items-center">
@@ -11,15 +14,20 @@ function Hero() {
             Danial <span className="text-violet-600">Arjmand</span>
           </h1>
           <p className="w-[30%] text-3xl font-medium">
-            I build <span className="text-violet-600">fast, interactive</span> <br /> and modern web platforms.
+            I build <span className="text-violet-600">fast, interactive</span>{" "}
+            <br /> and modern web platforms.
           </p>
           <p className="w-[25%] text-base mt-5 text-[#565196]">
             Frontend Developer with a passion for creating scalable and engaging
             user experiences using React, Next.js, and modern web technologies.
           </p>
           <div className="flex gap-5 mt-7">
-            <button className="w-[200px] bg-violet-600 text-white py-3 rounded-full hover:bg-violet-700">View My Projects</button>
-            <button className="w-[200px] bg-white text-black border-[2px] border-[#565196] py-3 rounded-full hover:bg-violet-100">Download CV</button>
+            <button className="w-[200px] bg-violet-600 text-white py-3 rounded-full hover:bg-violet-700 flex items-center justify-center gap-2">
+              View My Projects <BsArrowRight className="w-[18] h-[18]"/>
+            </button>
+            <button className="w-[180px] bg-white text-black border-[2px] border-[#565196] py-3 rounded-full hover:bg-violet-100 flex items-center justify-center gap-2">
+              Download CV <GoDownload className="w-[18] h-[18]"/>
+            </button>
           </div>
         </div>
       </div>
